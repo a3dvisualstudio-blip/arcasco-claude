@@ -9,6 +9,8 @@ Tú aceptas o corriges todo en la app. Claude nunca le manda nada a tus clientes
 - Tu cuenta de **Claude Pro** o **Max** (con la gratuita no alcanza).
 - Tu **usuario y contraseña** del sistema ARCASCO, los mismos con los que entras a la app.
 
+El paso a paso corto, para imprimir, está en [docs/ARCASCO-Instala-tu-Claude.pdf](docs/ARCASCO-Instala-tu-Claude.pdf).
+
 Hay dos formas de usarlo. Puedes tener las dos.
 
 ## Forma 1: en el teléfono o en claude.ai (la más fácil)
