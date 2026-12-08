@@ -18,7 +18,11 @@ cotización en el sistema, con **cada número y su porqué**. Tú lo **aceptas o
 10. «El cliente quiere cambiar dos ventanas, es un extra. ¿Cómo lo cotizo y qué le escribo?»
 11. «Gasté $1,500 de cemento en la casa de Pedregal.» / «Me pagaron el anticipo de la bodega.» / «Ya van 25 metros del muro.»
     Claude lo anota en el control de obra, te repite lo que quedó y lo marca «Por Claude» en la app. Si se equivocó: «borra ese».
-12. «Sincroniza lo que sabes.» / «¿Cómo saco el PDF? No me deja enviar, ¿qué hago?»
+12. «A Cuco ya le pago $700 al día.» / «Cierra la obra de la casa hogar.» / «Cámbiale el cliente a la cotización de la
+    cocina.» / «En la de Pelícanos el muro son 46 metros, no 40.» / «Ya me aceptaron la de la bodega.»
+    Claude cambia cualquier dato de una cotización o de una obra. Si el cambio mueve dinero, la partida queda en
+    **Revisar** para que tú la aceptes en la app. Enviar la cotización siempre lo haces tú.
+13. «Sincroniza lo que sabes.» / «¿Cómo saco el PDF? No me deja enviar, ¿qué hago?»
 
 ## Cómo se usa, en corto
 1. Pon los archivos de la obra en `obras/AAAA-MM Nombre de la obra/` (plano, fotos, notas).

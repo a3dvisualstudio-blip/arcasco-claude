@@ -22,7 +22,8 @@ Hay dos formas de usarlo. Puedes tener las dos.
 6. Prueba en un chat del Proyecto: «Busca zoclo en mi catálogo y dime cuánto lo cobré la última vez».
 
 Si ya lo habías conectado antes: en **Conectores**, desconecta ARCASCO y vuelve a conectarlo. Así aparecen las
-funciones nuevas (control de obra, gastos, cobros, personal y notas de voz).
+funciones nuevas (control de obra, gastos, cobros, personal, notas de voz y cambiar cualquier dato de una
+cotización o de una obra).
 
 ## Forma 2: en la compu, con esta carpeta (la más completa)
 
@@ -44,6 +45,7 @@ El detalle de cada paso y qué hacer si algo falla está en [INSTALAR.md](INSTAL
 - «¿Cuánto cobré por impermeabilizar azotea, cuándo y en qué obra?»
 - «Revisa la cotización de la casa Pérez. ¿Se me olvidó algo?»
 - «Gasté $1,500 de cemento en la casa de Pedregal.» / «Me pagaron el anticipo.» / «Ya van 25 metros del muro.»
+- «A Cuco ya le pago $700 al día.» / «El muro son 46 metros, no 40.» / «Ya me aceptaron la de la bodega.»
 - «¿Cómo vamos hoy?»
 - «Escríbele a la señora Pérez para mandarle la cotización.»
 
