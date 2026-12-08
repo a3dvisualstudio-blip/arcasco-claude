@@ -1,0 +1,5 @@
+# Todo lo que se sincroniza aquí es conocimiento de Arturo (sus precios y su criterio): no entra a git.
+# Solo se versionan estos dos archivos.
+*
+!.gitignore
+!LEEME.md

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arcasco": {
+      "type": "http",
+      "url": "https://arcasco.origenaimx.com/api/mcp"
+    }
+  }
+}

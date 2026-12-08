@@ -1,0 +1,11 @@
+{
+  "enabledMcpjsonServers": ["arcasco"],
+  "permissions": {
+    "allow": [
+      "mcp__arcasco__*",
+      "Read",
+      "Edit(/**)",
+      "Bash(shasum *)"
+    ]
+  }
+}
