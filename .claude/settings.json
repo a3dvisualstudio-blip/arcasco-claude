@@ -1,11 +1,25 @@
 {
-  "enabledMcpjsonServers": ["arcasco"],
+  "enabledMcpjsonServers": [
+    "arcasco"
+  ],
   "permissions": {
     "allow": [
       "mcp__arcasco__*",
       "Read",
       "Edit(/**)",
-      "Bash(shasum *)"
+      "Bash(shasum *)",
+      "Bash(sha256sum *)",
+      "Bash(git status*)",
+      "Bash(git pull*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git push)",
+      "Bash(git push origin*)",
+      "Bash(git log*)",
+      "Bash(git diff*)",
+      "Bash(git fetch*)",
+      "Bash(git config user.name*)",
+      "Bash(git merge --abort)"
     ]
   }
 }

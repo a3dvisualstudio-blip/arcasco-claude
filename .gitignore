@@ -1,0 +1,21 @@
+# Lo que NO viaja a GitHub (ni al repo de ARCASCO ni al kit).
+# conocimiento/ tiene su propio .gitignore: se sincroniza con el sistema, no con git.
+
+# Videos: pesan demasiado para GitHub (máximo 100 MB por archivo). Se quedan en la compu.
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.m4v
+
+# Archivos basura de Windows, Mac y Office
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+
+# Ajustes personales de Claude en cada compu
+.claude/settings.local.json

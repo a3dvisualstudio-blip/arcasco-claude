@@ -44,7 +44,7 @@ Arturo la cambia a mano en el archivo, no cuenta; se confirma en la app. Pon ent
 
 ## Pasos
 **A. Mira qué cambió aquí.** Lee `.sello` y `.manifiesto` (si no existen, es la **primera vez**: dile a Arturo «voy a
-copiar a esta carpeta lo que sabe el sistema; tarda un poco»). Corre `shasum -a 256 conocimiento/*/*.md` y compara con el
+copiar a esta carpeta lo que sabe el sistema; tarda un poco»). Corre `shasum -a 256 conocimiento/*/*.md` (en Windows, si `shasum` no existe, `sha256sum conocimiento/*/*.md`: da lo mismo) y compara con el
 manifiesto: un archivo con otra huella, o que no estaba, lo cambió o lo creó Arturo. (Si contesta «no matches found»,
 la carpeta está vacía: es la primera vez.)
 
@@ -70,7 +70,7 @@ Antes de preguntarle algo a Arturo, compara el texto del archivo con el del sist
 **D. Subir un cambio de Arturo.** Dile en una línea qué cambió («En *Factor* cambiaste que la obra chica va a 1.35»)
 y pregunta **por qué** (la razón es obligatoria; en sus palabras). Con su respuesta en el chat, `guardar_conocimiento`:
 con la `clave` y `version_base` = la versión que trae el archivo; o sin `clave` si es una entrada nueva (elige el tema
-que le toca y un título corto, y díselo). Quién lo dijo: Arturo, salvo que te diga que habla Pato. Si el sistema contesta
+que le toca y un título corto, y díselo). Quién lo dijo: quien usa esta compu (`git config user.name`: Arturo o Pato). Si el sistema contesta
 que cambió desde que la leíste, es un conflicto (E). Al terminar, baja esa entrada otra vez (ya tiene versión nueva).
 
 **E. Conflicto (cambió en los dos lados).** Enséñale las dos versiones en pocas líneas, con fecha y quién, y pregunta
